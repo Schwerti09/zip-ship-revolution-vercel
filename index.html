@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ZipShip Revolution</title>
+  <meta name="description" content="Minimaler Static-Site-Deploy-Test für ZipShip → GitHub → Vercel/Netlify." />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="badge">Deploy-Test</div>
+      <h1>ZipShip Revolution</h1>
+      <p class="sub">
+        Diese Seite ist absichtlich simpel: <strong>kein Build</strong>, <strong>keine Dependencies</strong>,
+        nur statische Files – perfekt zum Testen deiner ZIP → Repo → Vercel-Pipeline.
+      </p>
+      <div class="ctaRow">
+        <a class="btn primary" href="#" id="confettiBtn">Ping mich 👾</a>
+        <a class="btn ghost" href="https://github.com/Schwerti09/zip-ship-revolution" target="_blank" rel="noreferrer">Repo öffnen</a>
+      </div>
+      <p class="tiny" id="status">Status: bereit.</p>
+    </header>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Warum so simpel?</h2>
+        <p>
+          Damit du sofort siehst, ob ZipShip die Ordnerstruktur richtig setzt
+          (index.html im Repo-Root) und ob Vercel ohne Build/Framework korrekt deployt.
+        </p>
+      </article>
+      <article class="card">
+        <h2>Was Vercel mögen sollte</h2>
+        <ul>
+          <li><code>index.html</code> im Root</li>
+          <li>Absolute Pfade wie <code>/styles.css</code></li>
+          <li>Optional: <code>vercel.json</code> (hier minimal &amp; valid)</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h2>Next Step</h2>
+        <p>
+          Wenn das läuft, machen wir den „Stress-Test“: Vite/Next, /public, Build-Step, Publish-Dir,
+          Redirects – alles, was echte Projekte gerne kaputt macht.
+        </p>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <span>© <span id="year"></span> ZipShip Test</span>
+      <span class="dot">•</span>
+      <span id="buildStamp"></span>
+    </footer>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>
